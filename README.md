@@ -52,5 +52,5 @@ Software Engineering student at **Addis Ababa Science and Technology University 
 
 ### 📊 GitHub Stats
 
-![Mussie's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mussietarekegn&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mussietarekegn&layout=compact&theme=tokyonight&hide_border=true)
+![Mussie's GitHub Stats](https://github-stats-extended.vercel.app/api?username=mussietarekegn&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=mussietarekegn&layout=compact&theme=tokyonight&hide_border=true)
